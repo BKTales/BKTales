@@ -27,8 +27,8 @@ bktales# show running-config | include whoami
 
   [+] Networking & Routing Protocols
   [+] Defensive Security & System Hardening
-  [+] Home Lab Architect (self-hosted services, automation)
-  [+] Currently chasing: CCNA Certification
+  [+] Home Lab (self-hosted services, automation)
+  [+] Currently chasing: CCNA/University Exams
 
 bktales#
 ```
@@ -44,7 +44,7 @@ bktales# show cert-history detail
 
   [x] CCNA 1 - Introduction to Networks ............ VERIFIED
   [x] CCNA 2 - Switching, Routing & Wireless ........ VERIFIED
-  [~] CCNA 3 - Enterprise Networking & Automation ... 75%
+  [~] CCNA 3 - Enterprise Networking & Automation ... VERIFIED
 
 bktales#
 ```
@@ -53,7 +53,7 @@ bktales#
 
 [![CCNA1](https://img.shields.io/badge/CCNA_1-VERIFIED-39FF14?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0d1117)](https://www.credly.com/badges/4d22b52c-9cc4-4776-ba8a-a19928c74b53/)
 [![CCNA2](https://img.shields.io/badge/CCNA_2-VERIFIED-39FF14?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0d1117)](https://www.credly.com/badges/1445b344-a4da-4d80-ae30-de43fa97264d/public_url)
-![CCNA3](https://img.shields.io/badge/CCNA_3-IN_PROGRESS-FF00FF?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0d1117)
+[![CCNA3](https://img.shields.io/badge/CCNA_3-VERIFIED-39FF14?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0d1117)(https://www.credly.com/badges/4020cb16-8829-4fb6-a8bb-a5526ce49e91/public_url)
 
 </div>
 
