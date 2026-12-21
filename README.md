@@ -44,7 +44,7 @@ bktales# show cert-history detail
 
   [x] CCNA 1 - Introduction to Networks ............ VERIFIED
   [x] CCNA 2 - Switching, Routing & Wireless ........ VERIFIED
-  [~] CCNA 3 - Enterprise Networking & Automation ... VERIFIED
+  [x] CCNA 3 - Enterprise Networking & Automation ... VERIFIED
 
 bktales#
 ```
